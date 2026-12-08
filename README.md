@@ -29,7 +29,7 @@ Zoomie is a box torso (5 kg) with four legs, three motors each: hip roll, hip pi
 
 ## How it works
 
-### 1. A thousand robots at once
+### 1. A thousand robots at once.
 
 RL needs a ridiculous amount of experience, so the env is built for throughput. All 1024 robots live as rows of one big state array. Each policy step:
 
