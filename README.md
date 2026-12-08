@@ -133,7 +133,7 @@ Both runs: 800 PPO iterations, 19.7M env steps, same seed, same everything excep
 pip install -r requirements.txt
 ```
 
-Drive it yourself: arrow keys walk and turn, `,` and `.` strafe, **space kicks it**, `0` stops.
+Drive it yourself: arrow keys walk and turn, `,` and `.` strafe, **space kicks it**, `0` stops
 
 ```bash
 python scripts/play.py
