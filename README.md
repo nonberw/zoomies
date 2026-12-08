@@ -35,7 +35,7 @@ RL needs a ridiculous amount of experience, so the env is built for throughput. 
 
 1. actions $\to$ joint targets $q^{target} = q^{default} + 0.25\,a$,
 2. `mujoco.rollout` advances every robot by 4 physics steps (5 ms each, so the policy runs at 50 Hz) across all CPU cores in C,
-3. observations, rewards, falls and resets are computed for the whole batch at once in NumPy.
+3. observations, rewards, falls and resets are computed for the whole batch at once in NumPy
 
 No Python loop over robots anywhere. Raw env speed is about 59k steps/s. With the GPU running the policy and PPO updates on top, it's about 19k steps/s.
 
