@@ -27,7 +27,7 @@
 
 Zoomie is a box torso (5 kg) with four legs, three motors each: hip roll, hip pitch and knee. Thighs and calves are 18 cm, feet are little spheres, and the total mass is 10.2 kg. Each motor is a position servo ($k_p = 30$, torque limit 25 Nm). The policy doesn't output torques. It outputs joint *targets* around a crouched standing pose, and the servos do the rest. That one design choice makes learning dramatically easier, and it's what most real legged robots do.
 
-## How it works.
+## How it works
 
 ### 1. A thousand robots at once.
 
