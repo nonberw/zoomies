@@ -76,7 +76,7 @@ During training, every robot gets shoved every 4 to 8 seconds: an instant veloci
 
 ## Results
 
-All numbers below are from `scripts/evaluate.py` and `scripts/kick_directions.py`. They use 256 robots per test, with fresh friction and mass randomization, and the deterministic policy.
+All numbers below are from `scripts/evaluate.py` and `scripts/kick_directions.py`. They use 256 robots per test, with fresh friction and mass randomization, and the deterministic policy
 
 ### It goes where you tell it
 
