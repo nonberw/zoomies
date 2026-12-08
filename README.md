@@ -21,7 +21,7 @@
 - **1024 robots in parallel** on MuJoCo's C thread pool, about 19k env steps per second *including* learning, on a laptop.
 - **Tracks velocity commands** almost exactly: asked for 1.0 m/s forward, it does 1.00.
 - **Kick-proof-ish**: trained with random shoves, it survives a 1.5 m/s kick 93% of the time. The same robot trained without kicks: 43%.
-- 19.7M env steps, about 20 minutes of training when the laptop isn't busy with anything else.
+- 19.7M env steps, about 20 minutes of training when the laptop isn't busy with anything else
 
 ## The robot
 
