@@ -66,7 +66,7 @@ The policy is a Gaussian $\pi_\theta(a\,|\,s) = \mathcal{N}(\mu_\theta(s), \sigm
 - **Clipped surrogate**: maximize $\mathbb{E}\big[\min(\rho_t \hat A_t,\ \mathrm{clip}(\rho_t, 0.8, 1.2)\,\hat A_t)\big]$ with $\rho_t = \pi_\theta(a_t|s_t) / \pi_{old}(a_t|s_t)$. Translation: improve, but not so much in one step that you wreck what already works.
 - **Adaptive learning rate**: estimate the KL divergence between the old and new policy after every minibatch. Too big, the LR drops; too small, it grows.
 - **Time-limit bootstrapping**: hitting the 20 s limit isn't the robot's fault, so the reward gets $+\gamma V(s_T)$ instead of pretending the world ended. Skip this and the critic learns that life is meaningless after 20 seconds, which is relatable, but bad for walking.
-- Plus running observation normalization, a clipped value loss, gradient clipping and a small entropy bonus.
+- Plus running observation normalization, a clipped value loss, gradient clipping and a small entropy bonus
 
 The tests check GAE against a hand computation and make sure PPO actually solves a toy problem whose answer is known.
 
