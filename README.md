@@ -10,7 +10,7 @@
 
 ![demo](assets/demo.gif)
 
-*One policy, steered by velocity commands: walk, turn, strafe, then two kicks (1.25 m/s and 1.1 m/s of instant velocity change, red arrows). Nothing here is scripted motion. Every joint target comes from a neural network that learned by trial and error.*
+*One policy, steered by velocity commands: walk, turn, strafe, then two kicks (1.25 m/s and 1.1 m/s of instant velocity change, red arrows). Nothing here is scripted motion. Every joint target comes from a neural network that learned by trial and error*
 
 ---
 
