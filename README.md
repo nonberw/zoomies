@@ -58,7 +58,7 @@ Body-frame linear and angular velocity, gravity direction in the body frame (tha
 
 An episode ends when the torso tilts past 60 degrees or drops below 12 cm, or after 20 seconds.
 
-### 4. PPO, from scratch
+### 4. PPO, from scratch.
 
 The policy is a Gaussian $\pi_\theta(a\,|\,s) = \mathcal{N}(\mu_\theta(s), \sigma)$ from an MLP (512-256-128, ELU), with a separate critic $V_\phi(s)$. Each update collects 24 steps from all 1024 robots (about 25k transitions), then:
 
