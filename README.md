@@ -16,6 +16,7 @@
 
 ## TL;DR
 
+
 - **Zoomie**: a 12-motor, 10 kg quadruped designed for this project in MuJoCo
 - **PPO from scratch** in PyTorch: GAE, clipped objectives, observation normalization, adaptive learning rate, time-limit bootstrapping. No Stable-Baselines, no RL library.
 - **1024 robots in parallel** on MuJoCo's C thread pool, about 19k env steps per second *including* learning, on a laptop.
