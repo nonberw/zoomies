@@ -8,7 +8,7 @@
 
 
 > A four-legged robot I designed, a reinforcement learning algorithm I wrote from scratch, and 1024 copies of the robot falling over in parallel until they stop falling over.
-> Twenty minutes later it walks, turns, strafes, and takes a kick without eating the floor
+> Twenty minutes later it walks, turns, strafes, and takes a kick without eating the floor.
 
 
 
