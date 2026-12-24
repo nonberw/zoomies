@@ -3,7 +3,7 @@
 [![tests](https://github.com/nonberw/zoomies/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/nonberw/zoomies/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](requirements.txt)
-[![MuJoCo](https://img.shields.io/badge/physics-MuJoCo-0b7285.svg)](https://mujoco.org).
+[![MuJoCo](https://img.shields.io/badge/physics-MuJoCo-0b7285.svg)](https://mujoco.org)
 
 
 
